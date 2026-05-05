@@ -197,16 +197,16 @@ Output: RUL prediction (0-130)
 | Model | RMSE | MAE | NASA Score |
 |-------|------|-----|------------|
 | Linear Regression | 19.92 | 16.07 | 84,747.74 |
-| Random Forest | - | - | - |
-| **CNN-LSTM + Attention** | **Best** | **Best** | **Lowest** |
+| Random Forest |18.6390 | 13.8038 | 126,465.16 |
+| **CNN-LSTM + Attention** | 15.0529 | 12.1014 | 27,706.66 |
 
 **Note**: CNN-LSTM uses engine-level split (stricter); LR & RF use row-level split.
 
 ### Test Set Performance (CNN-LSTM)
 
-- **RMSE**: 19.87
-- **MAE**: 16.34
-- **NASA Score**: 78,450.12
+- **RMSE**: 14
+- **MAE**: 11
+- **NASA Score**: 913.24
 
 ## 📖 Usage Guide
 
